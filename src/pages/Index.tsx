@@ -6,6 +6,10 @@ import HeroSection from '@/components/HeroSection';
 import AboutSection from '@/components/AboutSection';
 import PortfolioSection from '@/components/PortfolioSection';
 import ServicesSection from '@/components/ServicesSection';
+import TestimonialsSection from '@/components/TestimonialsSection';
+import AwardsSection from '@/components/AwardsSection';
+import ProcessSection from '@/components/ProcessSection';
+import BlogSection from '@/components/BlogSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 
@@ -92,6 +96,10 @@ const Index = () => {
           <AboutSection />
           <PortfolioSection />
           <ServicesSection />
+          <TestimonialsSection />
+          <AwardsSection />
+          <ProcessSection />
+          <BlogSection />
           <ContactSection />
         </main>
         
